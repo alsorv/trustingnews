@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How AI Works - Interactive Graphic</title>
+    <link rel="preconnect" href="[https://fonts.googleapis.com](https://fonts.googleapis.com)">
+    <link rel="preconnect" href="[https://fonts.gstatic.com](https://fonts.gstatic.com)" crossorigin>
+    <link href="[https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap](https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap)" rel="stylesheet">
+    <link rel="stylesheet" href="[https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css](https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css)">
+    
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="infographic-container">
+    
+    <!-- Timeline Line -->
+    <div class="timeline-line"></div>
+
+    <!-- Header -->
+    <section>
+        <i class="fa-solid fa-robot big-icon" style="font-size: 80px; margin-bottom: 30px;"></i>
+        <h1>How AI Works</h1>
+        <p class="subtitle">An interactive guide to Generative AI</p>
+    </section>
+
+    <!-- 1. What is Gen AI -->
+    <section>
+        <div class="timeline-dot"></div>
+        <div class="content-card">
+            <h2>What is Generative AI?</h2>
+            <p>Generative AI is a type of artificial intelligence that creates <strong>new content</strong> in response to a user’s prompt or request.</p>
+            
+            <div class="grid-4">
+                <div class="tile">
+                    <i class="fa-solid fa-align-left"></i>
+                    <h4>Text</h4>
+                </div>
+                <div class="tile">
+                    <i class="fa-regular fa-image"></i>
+                    <h4>Images</h4>
+                </div>
+                <div class="tile">
+                    <i class="fa-solid fa-video"></i>
+                    <h4>Video</h4>
+                </div>
+                <div class="tile">
+                    <i class="fa-solid fa-music"></i>
+                    <h4>Audio</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. What is an LLM -->
+    <section>
+        <div class="timeline-dot"></div>
+        <div class="content-card">
+            <div class="grid-2" style="align-items: center;">
+                <div style="text-align: center;">
+                    <i class="fa-solid fa-comments" style="font-size: 80px; color: #006633; opacity: 0.2;"></i>
+                </div>
+                <div>
+                    <h2>What is an LLM?</h2>
+                    <p>An <strong>LLM</strong> (Large Language Model) is a type of generative AI focused on understanding and producing language.</p>
+                    <p style="font-size: 18px; margin-top: 10px; background: #f4fcf7; padding: 10px; border-radius: 6px; display: inline-block;">
+                        <i class="fa-solid fa-check" style="margin-right: 5px; color:#006633;"></i> Designed to have human-like conversations.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Where does it get info? -->
+    <section>
+        <div class="timeline-dot"></div>
+        <div class="content-card">
+            <h2>Where does AI get its information?</h2>
+            <div class="grid-2">
+                <div>
+                    <ul class="clean-list">
+                        <li><i class="fa-solid fa-database"></i> <strong>Huge Amounts of Data:</strong> Books, websites, articles, code, images, and audio.</li>
+                        <li><i class="fa-solid fa-project-diagram"></i> <strong>Patterns, Not Facts:</strong> It uses deep learning to identify patterns and relationships.</li>
+                    </ul>
+                </div>
+                <div class="highlight-box" style="border: 2px dashed #ccc; background: #fafafa;">
+                    <i class="fa-solid fa-lightbulb" style="font-size: 40px; color: #f59e0b; margin-bottom: 10px;"></i>
+                    <p style="font-size: 18px; margin: 0;">It’s like a smart program that learns from examples to create something new.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Quality In, Quality Out -->
+    <section>
+        <div class="timeline-dot"></div>
+        <div class="content-card">
+            <h2>Why care about data sources?</h2>
+            <div class="grid-2">
+                <div>
+                    <h3>Quality In, Quality Out</h3>
+                    <p>The information AI is trained on directly impacts the quality of its outputs. If training data is wrong, old, inconsistent, or biased, the response will be too.</p>
+                </div>
+                <!-- Box with Green Theme requested -->
+                <div class="highlight-box green-theme">
+                    <i class="fa-solid fa-ban" style="font-size: 50px; margin-bottom: 20px;"></i>
+                    <h3 style="font-size: 32px; line-height: 1.2;">It can't think on its own.</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Why Data Matters -->
+    <section>
+        <div class="timeline-dot"></div>
+        <div class="content-card">
+            <h2>Why the data matters</h2>
+            <div class="grid-2">
+                <div class="tile">
+                    <i class="fa-solid fa-copyright"></i>
+                    <h4>Copyright & Privacy</h4>
+                    <p>Can expose personal info or duplicate work without permission.</p>
+                </div>
+                <div class="tile">
+                    <i class="fa-solid fa-scale-unbalanced"></i>
+                    <h4>Bias</h4>
+                    <p>Poor representation leads to skewed answers and inequality.</p>
+                </div>
+            </div>
+            <div class="tile" style="margin-top: 20px;">
+                <i class="fa-solid fa-calendar-xmark"></i>
+                <h4>Outdated Information</h4>
+                <p>AI is trained on past data, so it may get breaking news wrong.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Mistakes & Hallucinations -->
+    <section>
+        <div class="timeline-dot"></div>
+        <div class="content-card">
+            <h2>Can AI make mistakes?</h2>
+            <div class="grid-2" style="align-items: center;">
+                <!-- YES box with Green Theme requested -->
+                <div class="highlight-box green-theme">
+                    <h3 style="font-size: 60px;">YES.</h3>
+                </div>
+                <div>
+                    <h3>Hallucinations</h3>
+                    <p>AI makes mistakes confidently. It may generate content as factual when it is actually inaccurate, misleading, or made up.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Risks -->
+    <section style="margin-bottom: 0;">
+        <div class="timeline-dot"></div>
+        <div class="content-card">
+            <h2>The risks of hallucinations</h2>
+            <ul class="clean-list" style="margin-top: 20px;">
+                <li><i class="fa-solid fa-triangle-exclamation"></i> They are presented as factual and accurate.</li>
+                <li><i class="fa-solid fa-mask"></i> They can sound plausible and be convincing.</li>
+                <li><i class="fa-solid fa-user-injured"></i> People may act on incorrect and harmful content.</li>
+                <li><i class="fa-solid fa-bullhorn"></i> They can be repeated, amplified, and shared quickly.</li>
+            </ul>
+        </div>
+    </section>
+
+</div>
+
+<!-- Link to external JS file -->
+<script src="script.js"></script>
+
+</body>
+</html>
